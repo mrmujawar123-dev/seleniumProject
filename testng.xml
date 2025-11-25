@@ -1,0 +1,17 @@
+<!-- <suite name="Suite1" verbose="1">
+  <test name="Nopackage">
+    <classes>
+       <class name="hrms.testscripts.TC001"/>
+       <class name="hrms.testscripts.TC002_AddEmp"/>
+    </classes>
+  </test>
+</suite>
+-->
+
+<suite name="Suite2" verbose="1">
+  <test name="Nopackage">
+    <packages>
+      <package name="hrms.testscripts"/>
+      </packages>
+  </test>
+</suite>
